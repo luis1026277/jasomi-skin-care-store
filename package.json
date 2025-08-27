@@ -1,0 +1,22 @@
+{
+  "name": "jasomi-skin-care-store",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^10.12.16",
+    "lucide-react": "^0.290.0",
+    "tailwindcss": "^3.3.3",
+    "postcss": "^8.4.25",
+    "autoprefixer": "^10.4.15"
+  },
+  "devDependencies": {
+    "vite": "^4.4.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
